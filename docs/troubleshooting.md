@@ -59,6 +59,10 @@ reload again for the same failure.
 
 ## Testing recovery locally
 
+If a framework shows its fallback without a reload, it may have caught the error
+before the global listener saw it. See [forwarding caught chunk errors](caught-errors.md)
+for tested React, Vue Router, and Angular examples.
+
 ### With the bundled demo
 
 From the repository root:

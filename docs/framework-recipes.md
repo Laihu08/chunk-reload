@@ -2,6 +2,9 @@
 
 Install the listener once per app. Use either `import "chunk-reload/install"` or `installChunkReload()`.
 
+If a framework catches a failed lazy import before it reaches the global listener,
+see [forwarding caught chunk errors](caught-errors.md) for React, Vue Router, and Angular recipes.
+
 ## Next.js
 
 Both routers can use the same `components/ChunkReloadListener.tsx`. To record a deploy ID, set `NEXT_PUBLIC_BUILD_ID` to your build ID or commit SHA before running `next build`.
